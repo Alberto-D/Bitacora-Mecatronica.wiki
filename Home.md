@@ -2,7 +2,6 @@
 Usando freecad se han creado soportes de prueba para la corona de un servo en Soporte-servo-ensanchado.stl y una rueda loca para añadir a la base en Rueda_canica.FCStd, se pueden observar en las imagenes.
 
 
-<img src="https://github.com/amayorga27/Mecatronica-Proyecto/blob/main/Doc/images/Rueda-canica.png">
 
 He creado piezas pequeñas para probar que más tarde se incorporaran al robot completo, como por ejemplo una rueda loca con una canica
 
